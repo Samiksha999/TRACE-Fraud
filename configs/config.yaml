@@ -1,0 +1,24 @@
+project:
+  name: TRACE-Fraud
+  version: 0.1.0
+  random_seed: 42
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  notebooks: notebooks
+  results: results
+  reports: reports
+
+experiment:
+  test_size: 0.2
+  random_state: 42
+  target_column: Class
+
+evaluation:
+  metrics:
+    - precision
+    - recall
+    - f1_score
+    - roc_auc
+    - average_precision
